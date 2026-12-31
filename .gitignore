@@ -1,0 +1,18 @@
+﻿# Checkpoints et caches Spark / Ivy
+checkpoints/
+.ivy/
+derby.log
+metastore_db/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sauvegardes locales et exports lourds
+*.bak
+*.csv
+*.json
+!sample_*.json
+.env
