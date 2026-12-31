@@ -58,6 +58,8 @@ STOPWORDS = [
     "this", "that", "with", "from", "have", "your", "what", "about", "when",
     "they", "them", "been", "were", "will", "just", "like", "more", "some",
     "there", "their", "would", "could", "also", "into", "here", "only",
+    "year", "people", "time", "good", "think", "really", "know", "because",
+    "much", "even", "want",
     "https", "http", "pour", "dans", "avec", "cette", "sont", "plus",
     "nous", "vous", "tout", "faire", "elle", "mais",
 ]
@@ -74,6 +76,7 @@ words = (
         (F.length("word") >= 4)
         & ~F.col("word").isin(STOPWORDS)
         & ~F.col("word").rlike(r"^[0-9_]+$")
+        & F.col("word").rlike(r"^[a-zà-öø-ÿ0-9_#]+$")
     )
 )
 
